@@ -1,6 +1,16 @@
 window.VGI_DATA = {
   // Add new selected publications at the top. Image file goes in /images/publications/.
   publications: [
+    { title: "When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs",
+      authors: "J.-Y. Lee, J.-H. Lee, and G.-M. Park†",
+      venue: "AAAI", year: 2027, tag: null,
+      paper: "", code: "",
+      image: "/images/publications/2027/when.png" },
+    { title: "AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation",
+      authors: "S. Choi, T.-Y. Lee, and G.-M. Park†",
+      venue: "AAAI", year: 2027, tag: null,
+      paper: "", code: "",
+      image: "/images/publications/2027/av-safetybench.png" },
     { title: "Training-Free Open World Object Detection",
       authors: "J.-W. Heo, C.-S. Woo, and G.-M. Park†",
       venue: "NeurIPS", year: 2026, tag: null,
@@ -109,6 +119,7 @@ window.VGI_DATA = {
   ],
   // Add new news items at the top, newest date first.
   news: [
+    { date: "2026-12-01", html: "<b class='accent'>Two papers</b> were accepted to <b><i>AAAI 2027</i></b>." },
     { date: "2026-10-27", html: "Prof. Gyeong-Moon Park will serve as an <b>Area Chair</b> for <a href='https://aclrollingreview.org/' target='_blank' rel='noopener noreferrer' class='news-link'><b><i>ARR 2026 October Cycle</i></b></a>." },
     { date: "2026-10-15", html: "<b>One paper</b> was accepted to <b><i>WACV 2027</i></b>." },
     { date: "2026-09-26", html: "<b>One paper</b> was accepted to <b><i>NeurIPS 2026</i></b>." },

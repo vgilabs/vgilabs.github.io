@@ -15,6 +15,9 @@ window.VGI_MEMBERS = {
       { school: 'Kyung Hee University', location: 'Yongin, Republic of Korea', degree: 'B.S. in Computer Science and Engineering', advisor: 'Prof. Gyeong-Moon Park' }
     ],
     publications: [
+      { num: 8, authors: 'J.-Y. Lee, <me>J.-H. Lee</me>, and G.-M. Park<sup>†</sup>',
+        title: 'When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs',
+        venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' },
       { num: 7, authors: '<me>J.-H. Lee</me>, M.-Y. Park, J.-Y. Moon, Jung Uk Kim<sup>†</sup>, and G.-M. Park<sup>†</sup>',
         title: 'Online Versatile Incremental Learning: Towards Class and Domain-Agnostic Adaptation at Any Time',
         venue: 'ECCV', venueFull: 'European Conference on Computer Vision', location: 'Malmö, Sweden', date: 'Sep. 2026' },
@@ -67,6 +70,9 @@ window.VGI_MEMBERS = {
       { school: 'Kyung Hee University', location: 'Yongin, Republic of Korea', degree: 'B.S. in Mechanical Engineering; B.S. in Computer Science and Engineering' }
     ],
     publications: [
+      { num: 8, authors: 'S. Choi, <me>T.-Y. Lee</me>, and G.-M. Park<sup>†</sup>',
+        title: 'AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation',
+        venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' },
       { num: 7, authors: 'Kang Eun Jeon, Yunsung Kang, Do Yeong Kang, <me>T.-Y. Lee</me>, G.-M. Park<sup>†</sup>, and Jong Hwan Ko<sup>†</sup>',
         title: 'R-ESC: Robustly Erasing Space Concepts via Stochastic Feature Remapping',
         venue: 'ECCV', venueFull: 'European Conference on Computer Vision', location: 'Malmö, Sweden', date: 'Sep. 2026' },
