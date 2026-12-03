@@ -10,7 +10,7 @@ window.VGI_DATA = {
       authors: "S. Choi, T.-Y. Lee, and G.-M. Park†",
       venue: "AAAI", year: 2027, tag: null,
       paper: "", code: "",
-      image: "/images/publications/2027/av-safetybench.png" },
+      image: "/images/publications/2027/fig2_taxonomy_grid.jpg" },
     { title: "Training-Free Open World Object Detection",
       authors: "J.-W. Heo, C.-S. Woo, and G.-M. Park†",
       venue: "NeurIPS", year: 2026, tag: null,
