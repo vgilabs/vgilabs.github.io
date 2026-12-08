@@ -411,6 +411,71 @@ window.VGI_MEMBERS = {
       { num: 1, authors: '<me>J. Kim</me>, G.-M. Park, Jong-Hwan Kim',
         title: 'Multi-channel Classification Resonance Network',
         venue: 'RiTA', venueFull: 'International Conference on Robot Intelligence Technology and Applications', location: 'Daejeon, Republic of Korea', date: 'Nov. 2019' }
+  kjoh: {
+    id: 'kjoh', name_en: 'Kyungjun Oh', name_kr: '오경준',
+    role: 'M.S.-Ph.D. student',
+    dept: 'Department of Artificial Intelligence, Korea University',
+    photo: '/images/members/kjoh.jpg',
+    email: 'rudwns55@g.skku.edu',
+    room: '#203B, Woo Jung Informatics Building',
+    interests: '',
+    education: [
+      { school: 'Korea University', location: 'Seoul, Republic of Korea', degree: 'M.S.-Ph.D. student in Artificial Intelligence', advisor: 'Prof. Gyeong-Moon Park' },
+      { school: 'Sungkyunkwan University', location: 'Suwon, Republic of Korea', degree: 'B.S. in Applied Artificial Intelligence' }
+    ]
+  },
+
+  jwkim: {
+    id: 'jwkim', name_en: 'Jiwoong Kim', name_kr: '김지웅',
+    role: 'M.S.-Ph.D. student',
+    dept: 'Department of Artificial Intelligence, Korea University',
+    photo: '/images/members/jwkim.jpg',
+    email: 'wldnd7145@gmail.com',
+    room: '#203B, Woo Jung Informatics Building',
+    interests: '',
+    education: [
+      { school: 'Korea University', location: 'Seoul, Republic of Korea', degree: 'M.S.-Ph.D. student in Artificial Intelligence', advisor: 'Prof. Gyeong-Moon Park' },
+      { school: 'Inha University', location: 'Incheon, Republic of Korea', degree: 'B.S. in Computer Science and Engineering' }
+    ]
+  },
+
+  jylee: {
+    id: 'jylee', name_en: 'Jung-Yeon Lee', name_kr: '이정연',
+    role: 'M.S.-Ph.D. student',
+    dept: 'Department of Artificial Intelligence, Korea University',
+    photo: '/images/members/jylee.jpg',
+    email: 'angel0308dl@gmail.com',
+    room: '#203B, Woo Jung Informatics Building',
+    interests: '',
+    education: [
+      { school: 'Korea University', location: 'Seoul, Republic of Korea', degree: 'M.S.-Ph.D. student in Artificial Intelligence', advisor: 'Prof. Gyeong-Moon Park' },
+      { school: 'Inha University', location: 'Incheon, Republic of Korea', degree: 'B.S. in Computer Science and Engineering' }
+    ],
+    publications: [
+      { num: 1, authors: '<me>J.-Y. Lee</me>, J.-H. Lee, and G.-M. Park<sup>†</sup>',
+        title: 'When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs',
+        venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' }
+    ]
+  },
+
+  sachoi: {
+    id: 'sachoi', name_en: 'Suah Choi', name_kr: '최수아',
+    role: 'B.S.-M.S.-Ph.D. student',
+    dept: 'Department of Artificial Intelligence, Korea University',
+    photo: '/images/members/sachoi.jpg',
+    email: 'latacha@korea.ac.kr',
+    room: '#203B, Woo Jung Informatics Building',
+    interests: '',
+    education: [
+      { school: 'Korea University', location: 'Seoul, Republic of Korea', degree: 'B.S.-M.S.-Ph.D. student in Artificial Intelligence', advisor: 'Prof. Gyeong-Moon Park' }
+    ],
+    publications: [
+      { num: 1, authors: '<me>S. Choi</me>, T.-Y. Lee, and G.-M. Park<sup>†</sup>',
+        title: 'AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation',
+        venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' }
+    ]
+  },
+
     ],
     patents: [
       { num: 11, authors: 'Jung-Hyuk Im, <me>J. Kim</me>, Won-Jong Ryu, Jeong-Young Jung, and Hwal Kim',
