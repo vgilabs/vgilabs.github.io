@@ -386,31 +386,6 @@ window.VGI_MEMBERS = {
     ]
   },
 
-  jhkim: {
-    id: 'jhkim', name_en: 'Joonhyuk Kim', name_kr: '김준혁',
-    role: 'Post-M.S. student',
-    dept: 'Department of Artificial Intelligence, Korea University',
-    photo: '/images/members/jhkim.jpg',
-    email: 'joonhyukkim@korea.ac.kr',
-    room: '#203B, Woo Jung Informatics Building',
-    interests: 'Computer Vision, Continual Learning, Domain Adaptation, Generative Models, Robotics',
-    education: [
-      { school: 'Korea Advanced Institute of Science and Technology', location: 'Daejeon, Republic of Korea', degree: 'M.S. in Electrical Engineering', advisor: 'Prof. Jong-Hwan Kim' },
-      { school: 'Seoul National University', location: 'Seoul, Republic of Korea', degree: 'B.S. in Mechanical and Aerospace Engineering' }
-    ],
-    publications: [
-      { num: 4, authors: 'Dong-Hwan Jang, Sanghyeok Chu, <me>J. Kim</me>, Bohyung Han',
-        title: 'Pooling Revisited: Your Receptive Field is Suboptimal',
-        venue: 'CVPR', venueFull: 'Computer Vision and Pattern Recognition', location: 'New Orleans, U.S.A.', date: 'Jun. 2022' },
-      { num: 3, authors: '<me>J. Kim</me>, Sahng-Min Yoo, G.-M. Park, Jong-Hwan Kim',
-        title: 'Continual Unsupervised Domain Adaptation for Semantic Segmentation',
-        venue: 'arXiv', venueFull: 'arXiv e-prints', location: '', date: 'Oct. 2021', journal: true },
-      { num: 2, authors: '<me>J. Kim</me>, Inug Yoon, G.-M. Park, Jong-Hwan Kim',
-        title: 'Non-Probabilistic Cosine Similarity Loss for Few-Shot Image Classification',
-        venue: 'BMVC', venueFull: 'British Machine Vision Conference', location: 'Manchester, United Kingdom', date: 'Sep. 2020' },
-      { num: 1, authors: '<me>J. Kim</me>, G.-M. Park, Jong-Hwan Kim',
-        title: 'Multi-channel Classification Resonance Network',
-        venue: 'RiTA', venueFull: 'International Conference on Robot Intelligence Technology and Applications', location: 'Daejeon, Republic of Korea', date: 'Nov. 2019' }
   kjoh: {
     id: 'kjoh', name_en: 'Kyungjun Oh', name_kr: '오경준',
     role: 'M.S.-Ph.D. student',
@@ -476,6 +451,31 @@ window.VGI_MEMBERS = {
     ]
   },
 
+  jhkim: {
+    id: 'jhkim', name_en: 'Joonhyuk Kim', name_kr: '김준혁',
+    role: 'Post-M.S. student',
+    dept: 'Department of Artificial Intelligence, Korea University',
+    photo: '/images/members/jhkim.jpg',
+    email: 'joonhyukkim@korea.ac.kr',
+    room: '#203B, Woo Jung Informatics Building',
+    interests: 'Computer Vision, Continual Learning, Domain Adaptation, Generative Models, Robotics',
+    education: [
+      { school: 'Korea Advanced Institute of Science and Technology', location: 'Daejeon, Republic of Korea', degree: 'M.S. in Electrical Engineering', advisor: 'Prof. Jong-Hwan Kim' },
+      { school: 'Seoul National University', location: 'Seoul, Republic of Korea', degree: 'B.S. in Mechanical and Aerospace Engineering' }
+    ],
+    publications: [
+      { num: 4, authors: 'Dong-Hwan Jang, Sanghyeok Chu, <me>J. Kim</me>, Bohyung Han',
+        title: 'Pooling Revisited: Your Receptive Field is Suboptimal',
+        venue: 'CVPR', venueFull: 'Computer Vision and Pattern Recognition', location: 'New Orleans, U.S.A.', date: 'Jun. 2022' },
+      { num: 3, authors: '<me>J. Kim</me>, Sahng-Min Yoo, G.-M. Park, Jong-Hwan Kim',
+        title: 'Continual Unsupervised Domain Adaptation for Semantic Segmentation',
+        venue: 'arXiv', venueFull: 'arXiv e-prints', location: '', date: 'Oct. 2021', journal: true },
+      { num: 2, authors: '<me>J. Kim</me>, Inug Yoon, G.-M. Park, Jong-Hwan Kim',
+        title: 'Non-Probabilistic Cosine Similarity Loss for Few-Shot Image Classification',
+        venue: 'BMVC', venueFull: 'British Machine Vision Conference', location: 'Manchester, United Kingdom', date: 'Sep. 2020' },
+      { num: 1, authors: '<me>J. Kim</me>, G.-M. Park, Jong-Hwan Kim',
+        title: 'Multi-channel Classification Resonance Network',
+        venue: 'RiTA', venueFull: 'International Conference on Robot Intelligence Technology and Applications', location: 'Daejeon, Republic of Korea', date: 'Nov. 2019' }
     ],
     patents: [
       { num: 11, authors: 'Jung-Hyuk Im, <me>J. Kim</me>, Won-Jong Ryu, Jeong-Young Jung, and Hwal Kim',
