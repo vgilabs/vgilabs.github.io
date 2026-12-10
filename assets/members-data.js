@@ -451,6 +451,20 @@ window.VGI_MEMBERS = {
     ]
   },
 
+  mjoonkim: {
+    id: 'mjoonkim', name_en: 'Minjoon Kim', name_kr: '김민준',
+    role: 'M.S. student (KIST Joint Program)',
+    dept: 'Center for Humanoid Research, Korea Institute of Science and Technology (KIST) &amp; Department of Artificial Intelligence, Korea University',
+    photo: '/images/members/Minjoonkim.jpg',
+    email: 'hubo416@kist.re.kr',
+    room: '#203B, Woo Jung Informatics Building',
+    interests: '',
+    education: [
+      { school: 'Korea University', location: 'Seoul, Republic of Korea', degree: 'M.S. student in Artificial Intelligence', advisor: 'Dr. Sungwook Yang &amp; Prof. Gyeong-Moon Park' },
+      { school: 'Inha University', location: 'Incheon, Republic of Korea', degree: 'B.S. in Mechanical Engineering' }
+    ]
+  },
+
   jhkim: {
     id: 'jhkim', name_en: 'Joonhyuk Kim', name_kr: '김준혁',
     role: 'Post-M.S. student',
