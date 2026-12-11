@@ -9,7 +9,7 @@ window.VGI_DATA = {
     { title: "When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs",
       authors: "J.-Y. Lee, J.-H. Lee, and G.-M. Park†",
       venue: "AAAI", year: 2027, tag: null,
-      paper: "", code: "",
+      paper: "", code: "https://github.com/KU-VGI/ABC",
       image: "/images/publications/2027/when.png" },
     { title: "Training-Free Open World Object Detection",
       authors: "J.-W. Heo, C.-S. Woo, and G.-M. Park†",
