@@ -16,7 +16,7 @@ window.VGI_MEMBERS = {
     ],
     publications: [
       { num: 8, authors: 'J.-Y. Lee, <me>J.-H. Lee</me>, and G.-M. Park<sup>†</sup>',
-        title: 'When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs',
+        title: 'When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs',
         venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' },
       { num: 7, authors: '<me>J.-H. Lee</me>, M.-Y. Park, J.-Y. Moon, Jung Uk Kim<sup>†</sup>, and G.-M. Park<sup>†</sup>',
         title: 'Online Versatile Incremental Learning: Towards Class and Domain-Agnostic Adaptation at Any Time',
@@ -428,7 +428,7 @@ window.VGI_MEMBERS = {
     ],
     publications: [
       { num: 1, authors: '<me>J.-Y. Lee</me>, J.-H. Lee, and G.-M. Park<sup>†</sup>',
-        title: 'When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs',
+        title: 'When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs',
         venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' }
     ]
   },
