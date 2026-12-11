@@ -136,17 +136,21 @@
       if (!stage || !slides || !progress) return;
       
       const markPI = s => s.replace(/G\.-M\. Park/g, '<b class="pi">G.-M. Park</b>');
+      const firstImage = (img) => Array.isArray(img) ? img[0] : img;
+      const imageHTML = (img) => Array.isArray(img)
+        ? `<div class="sel-image sel-image-multi">${img.map(src => `<div class="sel-image-pane" style="background-image:url('${src}')"></div>`).join('')}</div>`
+        : `<div class="sel-image" style="background-image:url('${img}')"></div>`;
       slides.innerHTML = items.map((p,i) => {
         const linksHTML = (p.paper || p.code)
           ? `<span class="sel-links">${p.paper ? `<a href="${p.paper}" target="_blank" rel="noopener">Paper</a>` : ''}${p.code ? `<a href="${p.code}" target="_blank" rel="noopener">Code</a>` : ''}</span>`
           : '';
 
-        
+
         const titleHTML = p.title + linksHTML;
         return `
         <article class="sel-slide ${i===0?'active':''}" data-idx="${i}">
-          <div class="sel-blur" style="background-image:url('${p.image}')"></div>
-          <div class="sel-image" style="background-image:url('${p.image}')"></div>
+          <div class="sel-blur" style="background-image:url('${firstImage(p.image)}')"></div>
+          ${imageHTML(p.image)}
           <div class="sel-body">
             <div class="sel-head">
               <div class="sel-venue">${p.venue} ${p.year}${p.tag ? `<span class="tag-inline">${p.tag}</span>` : ''}${p.note ? `<span class="tag-note">${p.note}</span>` : ''}</div>
@@ -164,7 +168,7 @@
       const totalStr = String(items.length).padStart(2,'0');
       if (thumbs) {
         thumbs.innerHTML = items.map((p,i) => `
-          <div class="sel-thumb ${i===0?'active':''}" data-idx="${i}" style="background-image:url('${p.image}')" role="button" tabindex="0" aria-label="${p.venue} ${p.year} — ${p.title}">
+          <div class="sel-thumb ${i===0?'active':''}" data-idx="${i}" style="background-image:url('${firstImage(p.image)}')" role="button" tabindex="0" aria-label="${p.venue} ${p.year} — ${p.title}">
             <span class="t-badge">${p.venue} ${p.year}</span>
           </div>`).join('');
       }

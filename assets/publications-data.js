@@ -1,13 +1,13 @@
 // Add new papers at the top of the list (matching their type: conf / journal / domestic / patent).
 window.VGI_PUBS = [
-  { type: 'conf', num: 50, year: 2027, selected: true,
-    authors: 'J.-Y. Lee, J.-H. Lee, and <me>G.-M. Park</me>†',
-    title: 'When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs',
-    venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence',
-    location: 'Montréal, Canada, Feb. 2027' },
   { type: 'conf', num: 49, year: 2027, selected: true,
     authors: 'S. Choi, T.-Y. Lee, and <me>G.-M. Park</me>†',
     title: 'AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation',
+    venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence',
+    location: 'Montréal, Canada, Feb. 2027' },
+  { type: 'conf', num: 50, year: 2027, selected: true,
+    authors: 'J.-Y. Lee, J.-H. Lee, and <me>G.-M. Park</me>†',
+    title: 'When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs',
     venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence',
     location: 'Montréal, Canada, Feb. 2027' },
   { type: 'conf', num: 48, year: 2027, selected: true,

@@ -1,16 +1,16 @@
 window.VGI_DATA = {
   // Add new selected publications at the top. Image file goes in /images/publications/.
   publications: [
+    { title: "AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation",
+      authors: "S. Choi, T.-Y. Lee, and G.-M. Park†",
+      venue: "AAAI", year: 2027, tag: null,
+      paper: "", code: "",
+      image: ["/images/publications/2027/av-safetybench.png", "/images/publications/2027/fig2_taxonomy_grid.jpg"] },
     { title: "When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs",
       authors: "J.-Y. Lee, J.-H. Lee, and G.-M. Park†",
       venue: "AAAI", year: 2027, tag: null,
       paper: "", code: "",
       image: "/images/publications/2027/when.png" },
-    { title: "AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation",
-      authors: "S. Choi, T.-Y. Lee, and G.-M. Park†",
-      venue: "AAAI", year: 2027, tag: null,
-      paper: "", code: "",
-      image: "/images/publications/2027/fig2_taxonomy_grid.jpg" },
     { title: "Training-Free Open World Object Detection",
       authors: "J.-W. Heo, C.-S. Woo, and G.-M. Park†",
       venue: "NeurIPS", year: 2026, tag: null,
