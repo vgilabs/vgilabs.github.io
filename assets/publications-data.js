@@ -6,6 +6,7 @@ window.VGI_PUBS = [
     venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence',
     location: 'Montréal, Canada, Feb. 2027',
     paper: 'https://arxiv.org/abs/2609.06991',
+    code: 'https://github.com/KU-VGI/AV-SafetyBench',
     project: 'https://miko-mitama.github.io/av-safetybench/' },
   { type: 'conf', num: 50, year: 2027, selected: true,
     authors: 'J.-Y. Lee, J.-H. Lee, and <me>G.-M. Park</me>†',

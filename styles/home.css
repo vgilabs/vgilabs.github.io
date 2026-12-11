@@ -201,7 +201,7 @@ section { padding: 76px 0; }
     }
 
 .sel-image-multi {
-      display: flex; gap: 1px;
+      display: flex; gap: 20px;
       background-image: none;
     }
 

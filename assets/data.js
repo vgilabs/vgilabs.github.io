@@ -5,7 +5,7 @@ window.VGI_DATA = {
       authors: "S. Choi, T.-Y. Lee, and G.-M. Park†",
       venue: "AAAI", year: 2027, tag: null,
       paper: "https://arxiv.org/abs/2609.06991", code: "https://github.com/KU-VGI/AV-SafetyBench", project: "https://miko-mitama.github.io/av-safetybench/",
-      image: ["/images/publications/2027/av-safetybench.png", "/images/publications/2027/fig2_taxonomy_grid.jpg"] },
+      image: ["/images/publications/2027/fig2_taxonomy_grid.jpg", "/images/publications/2027/av-safetybench.png"] },
     { title: "When Seeing Overrides Hearing: Training-Free Mitigation of Cross-Modal Hallucination in Audio-Visual LLMs",
       authors: "J.-Y. Lee, J.-H. Lee, and G.-M. Park†",
       venue: "AAAI", year: 2027, tag: null,
