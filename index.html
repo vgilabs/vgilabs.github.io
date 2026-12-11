@@ -141,8 +141,8 @@
         ? `<div class="sel-image sel-image-multi">${img.map(src => `<div class="sel-image-pane" style="background-image:url('${src}')"></div>`).join('')}</div>`
         : `<div class="sel-image" style="background-image:url('${img}')"></div>`;
       slides.innerHTML = items.map((p,i) => {
-        const linksHTML = (p.paper || p.code)
-          ? `<span class="sel-links">${p.paper ? `<a href="${p.paper}" target="_blank" rel="noopener">Paper</a>` : ''}${p.code ? `<a href="${p.code}" target="_blank" rel="noopener">Code</a>` : ''}</span>`
+        const linksHTML = (p.paper || p.code || p.project)
+          ? `<span class="sel-links">${p.paper ? `<a href="${p.paper}" target="_blank" rel="noopener">Paper</a>` : ''}${p.code ? `<a href="${p.code}" target="_blank" rel="noopener">Code</a>` : ''}${p.project ? `<a href="${p.project}" target="_blank" rel="noopener">Project</a>` : ''}</span>`
           : '';
 
 
