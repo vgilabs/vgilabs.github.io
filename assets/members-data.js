@@ -540,5 +540,18 @@ window.VGI_MEMBERS = {
       { school: 'The University of Osaka', location: 'Osaka, Japan', degree: 'M.S. student' },
       { school: 'Leiden University', location: 'Leiden, The Netherlands', degree: 'B.S. in Computer Science' }
     ]
+  },
+
+  hncho: {
+    id: 'hncho', name_en: 'Hannah Cho', name_kr: '조한나',
+    role: 'Research Internship',
+    dept: 'Department of Artificial Intelligence, University of Seoul',
+    photo: '/images/members/hncho.jpg',
+    email: 'fgsltw65@gmail.com',
+    room: '#203B, Woo Jung Informatics Building',
+    interests: '',
+    education: [
+      { school: 'University of Seoul', location: 'Seoul, Republic of Korea', degree: 'B.S. student in Artificial Intelligence' }
+    ]
   }
 };
