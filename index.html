@@ -137,8 +137,8 @@
       
       const markPI = s => s.replace(/G\.-M\. Park/g, '<b class="pi">G.-M. Park</b>');
       slides.innerHTML = items.map((p,i) => {
-        const linksHTML = (p.paper || p.code)
-          ? `<span class="sel-links">${p.paper ? `<a href="${p.paper}" target="_blank" rel="noopener">Paper</a>` : ''}${p.code ? `<a href="${p.code}" target="_blank" rel="noopener">Code</a>` : ''}</span>`
+        const linksHTML = (p.paper || p.code || p.project)
+          ? `<span class="sel-links">${p.paper ? `<a href="${p.paper}" target="_blank" rel="noopener">Paper</a>` : ''}${p.code ? `<a href="${p.code}" target="_blank" rel="noopener">Code</a>` : ''}${p.project ? `<a href="${p.project}" target="_blank" rel="noopener">Project</a>` : ''}</span>`
           : '';
 
         

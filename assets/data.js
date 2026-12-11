@@ -9,7 +9,7 @@ window.VGI_DATA = {
     { title: "AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation",
       authors: "S. Choi, T.-Y. Lee, and G.-M. Park†",
       venue: "AAAI", year: 2027, tag: null,
-      paper: "https://arxiv.org/abs/2609.06991", code: "",
+      paper: "https://arxiv.org/abs/2609.06991", code: "https://github.com/KU-VGI/AV-SafetyBench", project: "https://miko-mitama.github.io/av-safetybench/",
       image: "/images/publications/2027/fig2_taxonomy_grid.jpg" },
     { title: "Training-Free Open World Object Detection",
       authors: "J.-W. Heo, C.-S. Woo, and G.-M. Park†",
