@@ -70,7 +70,7 @@ window.VGI_MEMBERS = {
       { school: 'Kyung Hee University', location: 'Yongin, Republic of Korea', degree: 'B.S. in Mechanical Engineering; B.S. in Computer Science and Engineering' }
     ],
     publications: [
-      { num: 9, authors: 'Yunsung Kang, Yeong Hwan Oh, <me>T.-Y. Lee</me>, G.-M. Park, Kang Eun Jeon, Yani Ioannou, and Jong Hwan Ko<sup>†</sup>',
+      { num: 9, authors: 'Yunsung Kang, Yeong Hwan Oh, <me>T.-Y. Lee</me>, G.-M. Park<sup>†</sup>, Kang Eun Jeon<sup>†</sup>, Yani Ioannou<sup>†</sup>, and Jong Hwan Ko<sup>†</sup>',
         title: 'Erase-while-Sparsify: Joint Sparse Training and Concept Erasure for Diffusion Models',
         venue: 'ICLR', venueFull: 'International Conference on Learning Representations', location: 'California, U.S.A.', date: 'Apr. 2027' },
       { num: 8, authors: 'S. Choi, <me>T.-Y. Lee</me>, and G.-M. Park<sup>†</sup>',

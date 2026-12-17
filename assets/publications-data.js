@@ -1,7 +1,7 @@
 // Add new papers at the top of the list (matching their type: conf / journal / domestic / patent).
 window.VGI_PUBS = [
   { type: 'conf', num: 51, year: 2027, selected: true,
-    authors: 'Yunsung Kang, Yeong Hwan Oh, T.-Y. Lee, <me>G.-M. Park</me>, Kang Eun Jeon, Yani Ioannou, and Jong Hwan Ko†',
+    authors: 'Yunsung Kang, Yeong Hwan Oh, T.-Y. Lee, <me>G.-M. Park</me>†, Kang Eun Jeon†, Yani Ioannou†, and Jong Hwan Ko†',
     title: 'Erase-while-Sparsify: Joint Sparse Training and Concept Erasure for Diffusion Models',
     venue: 'ICLR', venueFull: 'International Conference on Learning Representations',
     location: 'California, U.S.A., Apr. 2027',
