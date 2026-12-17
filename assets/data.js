@@ -119,6 +119,7 @@ window.VGI_DATA = {
   ],
   // Add new news items at the top, newest date first.
   news: [
+    { date: "2026-12-17", html: "<b>One paper</b> was accepted to <b><i>ICLR 2027</i></b>." },
     { date: "2026-12-01", html: "<b class='accent'>Two papers</b> were accepted to <b><i>AAAI 2027</i></b>." },
     { date: "2026-10-27", html: "Prof. Gyeong-Moon Park will serve as an <b>Area Chair</b> for <a href='https://aclrollingreview.org/' target='_blank' rel='noopener noreferrer' class='news-link'><b><i>ARR 2026 October Cycle</i></b></a>." },
     { date: "2026-10-15", html: "<b>One paper</b> was accepted to <b><i>WACV 2027</i></b>." },
