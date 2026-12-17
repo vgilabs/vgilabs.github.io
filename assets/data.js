@@ -1,6 +1,11 @@
 window.VGI_DATA = {
   // Add new selected publications at the top. Image file goes in /images/publications/.
   publications: [
+    { title: "Erase-while-Sparsify: Joint Sparse Training and Concept Erasure for Diffusion Models",
+      authors: "Yunsung Kang, Yeong Hwan Oh, T.-Y. Lee, G.-M. Park†, Kang Eun Jeon†, Yani Ioannou†, and Jong Hwan Ko†",
+      venue: "ICLR", year: 2027, tag: null,
+      paper: "", code: "", project: "",
+      image: "/images/publications/2027/erase-while-sparsify.png" },
     { title: "AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation",
       authors: "S. Choi, T.-Y. Lee, and G.-M. Park†",
       venue: "AAAI", year: 2027, tag: null,
