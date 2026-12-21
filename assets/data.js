@@ -124,6 +124,9 @@ window.VGI_DATA = {
   ],
   // Add new news items at the top, newest date first.
   news: [
+    { date: "2026-12-21", html: "Prof. Gyeong-Moon Park will serve as an <b>Organizing Committee Member</b> of the <a href='http://conf2026s.ieieweb.org/2026s/' target='_blank' rel='noopener noreferrer' class='news-link'><b><i>2027 IEIE Summer Conference</i></b></a>."},
+    { date:"2026-12-18", html: "<a href='/html/members/profile.html?id=sachoi' class='news-link'>Suah Choi</a> won the <b class='accent'>Grand Prize (대상)</b> in the Research Paper Track at the <a href='/html/gallery.html#suah-poster-dec-2026' class='news-link'><b><i>AI·SW Project and Research Poster Competition</i></b></a>."},
+    { date: "2026-12-14", html: "<a href='/html/members/profile.html?id=sachoi' class='news-link'>Suah Choi</a> and <a href='/html/members/profile.html?id=jylee' class='news-link'>Jung-Yeon Lee</a> received <a href='https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/' target='_blank' rel='noopener noreferrer' class='news-link'><b><i>AAAI-27 Student Scholarship</i></b></a>."}, 
     { date: "2026-12-17", html: "<b>One paper</b> was accepted to <b><i>ICLR 2027</i></b>." },
     { date: "2026-12-01", html: "<b class='accent'>Two papers</b> were accepted to <b><i>AAAI 2027</i></b>." },
     { date: "2026-10-27", html: "Prof. Gyeong-Moon Park will serve as an <b>Area Chair</b> for <a href='https://aclrollingreview.org/' target='_blank' rel='noopener noreferrer' class='news-link'><b><i>ARR 2026 October Cycle</i></b></a>." },
