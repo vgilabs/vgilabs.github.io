@@ -17,7 +17,7 @@ window.VGI_MEMBERS = {
     publications: [
       { num: 8, authors: 'J.-Y. Lee, <me>J.-H. Lee</me>, and G.-M. Park<sup>†</sup>',
         title: 'When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs',
-        venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' },
+        venue: 'AAAI', venueFull: 'Association for the Advancement of Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' },
       { num: 7, authors: '<me>J.-H. Lee</me>, M.-Y. Park, J.-Y. Moon, Jung Uk Kim<sup>†</sup>, and G.-M. Park<sup>†</sup>',
         title: 'Online Versatile Incremental Learning: Towards Class and Domain-Agnostic Adaptation at Any Time',
         venue: 'ECCV', venueFull: 'European Conference on Computer Vision', location: 'Malmö, Sweden', date: 'Sep. 2026' },
@@ -75,7 +75,7 @@ window.VGI_MEMBERS = {
         venue: 'ICLR', venueFull: 'International Conference on Learning Representations', location: 'California, U.S.A.', date: 'Apr. 2027' },
       { num: 8, authors: 'S. Choi, <me>T.-Y. Lee</me>, and G.-M. Park<sup>†</sup>',
         title: 'AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation',
-        venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' },
+        venue: 'AAAI', venueFull: 'Association for the Advancement of Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' },
       { num: 7, authors: 'Kang Eun Jeon, Yunsung Kang, Do Yeong Kang, <me>T.-Y. Lee</me>, G.-M. Park<sup>†</sup>, and Jong Hwan Ko<sup>†</sup>',
         title: 'R-ESC: Robustly Erasing Space Concepts via Stochastic Feature Remapping',
         venue: 'ECCV', venueFull: 'European Conference on Computer Vision', location: 'Malmö, Sweden', date: 'Sep. 2026' },
@@ -432,7 +432,7 @@ window.VGI_MEMBERS = {
     publications: [
       { num: 1, authors: '<me>J.-Y. Lee</me>, J.-H. Lee, and G.-M. Park<sup>†</sup>',
         title: 'When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs',
-        venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' }
+        venue: 'AAAI', venueFull: 'Association for the Advancement of Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' }
     ]
   },
 
@@ -450,7 +450,7 @@ window.VGI_MEMBERS = {
     publications: [
       { num: 1, authors: '<me>S. Choi</me>, T.-Y. Lee, and G.-M. Park<sup>†</sup>',
         title: 'AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation',
-        venue: 'AAAI', venueFull: 'AAAI Conference on Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' }
+        venue: 'AAAI', venueFull: 'Association for the Advancement of Artificial Intelligence', location: 'Montréal, Canada', date: 'Feb. 2027' }
     ]
   },
 
